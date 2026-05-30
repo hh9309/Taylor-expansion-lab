@@ -1,0 +1,6 @@
+{
+  "name": "Taylor Vision",
+  "description": "Around the core idea of local approximation, this AI-powered mathematical visualization WebApp utilizes dynamic animations, real-time error feedback, and an AI Insight Copilot to transform Taylor series into an intuitive spatial exploration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
