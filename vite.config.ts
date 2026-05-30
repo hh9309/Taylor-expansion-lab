@@ -5,7 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/Elegance-limit-lab/',
+    base: '/Taylor-expansion-lab/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
